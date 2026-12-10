@@ -1,6 +1,5 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+HUSTVL License
+Version 1.0
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
@@ -32,10 +31,18 @@
       not limited to compiled object code, generated documentation,
       and conversions to other media types.
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+      "Work" means the material specified in the Scope Schedule, in Source
+      or Object form.
+
+      "Covered Weights" means the model checkpoints specified in the Scope
+      Schedule. For Sections 2 and 4, format conversions of Covered Weights,
+      including ONNX exports that incorporate those weights, are Object forms
+      of the Covered Weights.
+
+      "Commercial Closed-Source Software Product" means a software product
+      distributed for a commercial purpose whose source code as a whole is
+      not made available to recipients under terms permitting modification
+      and redistribution.
 
       "Derivative Works" shall mean any work, whether in Source or Object
       form, that is based on (or derived from) the Work and for which the
@@ -69,6 +76,12 @@
       copyright license to reproduce, prepare Derivative Works of,
       publicly display, publicly perform, sublicense, and distribute the
       Work and such Derivative Works in Source or Object form.
+
+      The grant includes permission to make format conversions of Covered
+      Weights and to distribute original or converted Covered Weights as
+      part of or alongside proprietary software, subject to Section 4.
+      This License does not require disclosure of the proprietary software's
+      source code.
 
    3. Grant of Patent License. Subject to the terms and conditions of
       this License, each Contributor hereby grants to You a perpetual,
@@ -119,6 +132,13 @@
           or as an addendum to the NOTICE text from the Work, provided
           that such additional attribution notices cannot be construed
           as modifying the License.
+
+      (e) If You distribute Covered Weights, in their original form or as a
+          format conversion (including ONNX), as part of or together with a
+          Commercial Closed-Source Software Product, You must include the
+          model name and official source URL for each model distributed in
+          readable documentation accompanying the product. Use the names
+          and URLs specified in the applicable Scope Schedule.
 
       You may add Your own copyright statement to Your modifications and
       may provide additional or different license terms and conditions
@@ -175,27 +195,22 @@
 
    END OF TERMS AND CONDITIONS
 
-   APPENDIX: How to apply the Apache License to your work.
+SCOPE SCHEDULE — PixelHacker / GitHub
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+Repository: https://github.com/hustvl/PixelHacker
 
-   Copyright [yyyy] [name of copyright owner]
+Work: Project-owned source code and documentation distributed under this
+License in the repository above, and the Covered Weights below.
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+Model name for Section 4(e): PixelHacker
+Official source URL for Section 4(e): https://huggingface.co/hustvl/PixelHacker
 
-       http://www.apache.org/licenses/LICENSE-2.0
+Covered Weights: The following checkpoint files when distributed by the
+Licensor under this License at the official source URL above.
+- pretrained/diffusion_pytorch_model.bin
+- ft_places2/diffusion_pytorch_model.bin
+- ft_celebahq/diffusion_pytorch_model.bin
+- ft_ffhq/diffusion_pytorch_model.bin
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+Excluded material: Files under vae/, training and evaluation datasets,
+and other third-party material.
